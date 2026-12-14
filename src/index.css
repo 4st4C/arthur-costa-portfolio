@@ -4,42 +4,55 @@ html {
   scroll-behavior: smooth;
 }
 
-@keyframes floatSlow {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-12px) rotate(1.2deg); }
+@keyframes cinemaReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(34px) scale(0.97);
+    filter: blur(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+    filter: blur(0px);
+  }
 }
 
-@keyframes floatReverse {
-  0%, 100% { transform: translateY(0px) translateX(0px); }
-  50% { transform: translateY(10px) translateX(-6px); }
+@keyframes orbDrift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(24px, -18px, 0) scale(1.06); }
 }
 
-@keyframes pulseGrid {
-  0%, 100% { opacity: 0.22; }
-  50% { opacity: 0.40; }
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
 }
 
-@keyframes slideInStage {
-  0% { opacity: 0; transform: translateY(22px) scale(0.98); filter: blur(4px); }
-  100% { opacity: 1; transform: translateY(0px) scale(1); filter: blur(0px); }
+.cinema-enter {
+  animation: cinemaReveal 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-.animate-float {
-  animation: floatSlow 7s ease-in-out infinite;
+.cinema-enter-delay-1 {
+  opacity: 0;
+  animation: cinemaReveal 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.12s forwards;
 }
 
-.animate-float-reverse {
-  animation: floatReverse 8.5s ease-in-out infinite;
+.cinema-enter-delay-2 {
+  opacity: 0;
+  animation: cinemaReveal 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.24s forwards;
 }
 
-.animate-stage {
-  animation: slideInStage 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+.cinema-enter-delay-3 {
+  opacity: 0;
+  animation: cinemaReveal 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.36s forwards;
+}
+
+.orb-drift {
+  animation: orbDrift 11s ease-in-out infinite;
 }
 
 .bg-tech-grid {
-  background-size: 42px 42px;
+  background-size: 48px 48px;
   background-image:
-    linear-gradient(to right, rgba(45, 212, 191, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(45, 212, 191, 0.08) 1px, transparent 1px);
-  animation: pulseGrid 8s ease-in-out infinite;
+    linear-gradient(to right, rgba(45, 212, 191, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(45, 212, 191, 0.06) 1px, transparent 1px);
 }
