@@ -42,10 +42,10 @@ interface Project {
 
 const PROJECTS: Project[] = [
   {
-    id: "elevo-system",
+    id: "solar-forge-saas",
     category: "energy",
     badge: { pt: "Produção • Energy Tech", en: "Production • Energy Tech" },
-    title: "Elevo System (Hybrid PV & BESS Sizer)",
+    title: "SolarForge — Engenharia & ERP Solar SaaS",
     subtitle: {
       pt: "Plataforma full-stack de dimensionamento fotovoltaico híbrido e armazenamento",
       en: "Full-stack hybrid photovoltaic & battery storage sizing platform",

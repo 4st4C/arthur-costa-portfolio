@@ -394,7 +394,7 @@ if ($budgetRatio >= 0.85) {
                 {
                   icon: Sun,
                   tag: "NASA POWER + Supabase",
-                  title: "Elevo System",
+                  title: "SolarForge",
                   desc:
                     lang === "pt"
                       ? "Dimensionamento híbrido PV + BESS com dados climáticos de todo o Brasil."
