@@ -48,7 +48,9 @@ const PROJECTS: Project[] = [
     title: "SolarForge — Engenharia & ERP Solar SaaS",
     subtitle: {
       pt: "Plataforma full-stack de dimensionamento fotovoltaico híbrido e armazenamento",
-      en: "Full-stack hybrid photovoltaic & battery storage sizing platform",
+      en: "Full-stack hybrid photovoltaic & battery storage sizing platform",,
+      repoUrl: "https://github.com/4st4C/solar-forge-saas",
+      liveUrl: "https://solar-forge-saas.vercel.app/comercial"
     },
     description: {
       pt: "Sistema corporativo integrado à API NASA POWER para coleta de irradiância solar e temperatura em municípios brasileiros, calculando perfis de carga, autossuficiência e despacho energético.",
