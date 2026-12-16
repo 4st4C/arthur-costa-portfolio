@@ -44,33 +44,33 @@ const PROJECTS: Project[] = [
   {
     id: "solar-forge-saas",
     category: "energy",
-    badge: { pt: "Produção • Energy Tech", en: "Production • Energy Tech" },
-    title: "SolarForge — Engenharia & ERP Solar SaaS",
+    badge: { pt: "Produção e Energy Tech", en: "Production and Energy Tech" },
+    title: "SolarForge: Engenharia e ERP Solar SaaS",
     subtitle: {
-      pt: "Plataforma full-stack de dimensionamento fotovoltaico híbrido e armazenamento",
-      en: "Full-stack hybrid photovoltaic & battery storage sizing platform",,
-      repoUrl: "https://github.com/4st4C/solar-forge-saas",
-      liveUrl: "https://solar-forge-saas.vercel.app/comercial"
+      pt: "Plataforma SaaS multi-tenant para dimensionamento fotovoltaico, orçamento e gestão operacional",
+      en: "Multi-tenant SaaS platform for solar sizing, quoting, and operational management"
     },
+    repoUrl: "https://github.com/4st4C/solar-forge-saas",
+    liveUrl: "https://solar-forge-saas.vercel.app/comercial",
     description: {
-      pt: "Sistema corporativo integrado à API NASA POWER para coleta de irradiância solar e temperatura em municípios brasileiros, calculando perfis de carga, autossuficiência e despacho energético.",
-      en: "Enterprise platform integrated with NASA POWER API to fetch solar irradiance and temperature across Brazilian municipalities, computing load profiles, self-sufficiency, and dispatch.",
+      pt: "Sistema web para integradoras solares com cálculo técnico em 6 topologias (On-Grid, Híbrido com baterias LFP, Retrofit e Off-Grid), lista de materiais automática, propostas em PDF, esteira de 10 departamentos e financeiro.",
+      en: "Web platform for solar integrators with technical sizing across 6 topologies (On-Grid, Hybrid with LFP batteries, Retrofit, and Off-Grid), automated BOM, PDF quotes, 10-department workflow, and financials."
     },
     highlights: {
       pt: [
-        "Integração geoespacial com NASA POWER API em tempo real",
-        "Modelagem de sistemas híbridos On-Grid + BESS",
-        "Banco de dados relacional e autenticação via Supabase",
+        "Motor para 6 topologias com validação MPPT, overload e múltiplos inversores",
+        "Esteira em 10 setores com fila Round-Robin e proposta PDF personalizável",
+        "Controle financeiro, isolamento por setor e vitrine em /comercial"
       ],
       en: [
-        "Real-time geospatial integration with NASA POWER API",
-        "Hybrid On-Grid + BESS sizing engine",
-        "Relational database and auth powered by Supabase",
-      ],
+        "Engine for 6 topologies with MPPT and overload checks plus multi-inverter support",
+        "10-department workflow with Round-Robin engineering queue and custom PDF quotes",
+        "Financial control, role and department isolation, and /comercial showcase"
+      ]
     },
-    stack: ["React", "TypeScript", "Tailwind CSS", "Supabase", "NASA POWER API"],
+    stack: ["React", "TypeScript", "Tailwind CSS", "Vite", "Supabase"],
     icon: Sun,
-    accent: "from-teal-500/20 to-emerald-500/5",
+    accent: "amber"
   },
   {
     id: "hybrid-bess-ems",
@@ -376,7 +376,7 @@ export default function App() {
 
               <div className="flex flex-wrap items-center gap-4 pt-1 text-xs text-slate-400 font-mono">
                 <span className="inline-flex items-center gap-1.5">
-                  <MapPin className="w-3.5 h-3.5 text-teal-400" /> Maringá — PR, Brasil
+                  <MapPin className="w-3.5 h-3.5 text-teal-400" /> Maringá: PR, Brasil
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <Terminal className="w-3.5 h-3.5 text-teal-400" /> React • TypeScript • PHP/Laravel • Python • SQL
@@ -619,11 +619,11 @@ export default function App() {
               <div className="space-y-5 border-l-2 border-slate-800 pl-5">
                 <div className="relative">
                   <span className="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-teal-400 ring-4 ring-[#09121A]" />
-                  <span className="text-[11px] font-mono text-teal-300">2025 — 2026 • Maringá, PR</span>
+                  <span className="text-[11px] font-mono text-teal-300">2025: 2026 • Maringá, PR</span>
                   <h3 className="text-base font-bold text-white mt-0.5">
                     {lang === "pt"
-                      ? "Desenvolvimento de Software & TI — Elevo Energy"
-                      : "Software Development & IT — Elevo Energy"}
+                      ? "Desenvolvimento de Software & TI: Elevo Energy"
+                      : "Software Development & IT: Elevo Energy"}
                   </h3>
                   <p className="text-xs text-slate-400 mt-1.5 leading-relaxed">
                     {lang === "pt"
@@ -634,11 +634,11 @@ export default function App() {
 
                 <div className="relative">
                   <span className="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-slate-600 ring-4 ring-[#09121A]" />
-                  <span className="text-[11px] font-mono text-slate-400">2023 — 2025 • 2 Anos</span>
+                  <span className="text-[11px] font-mono text-slate-400">2023: 2025 • 2 Anos</span>
                   <h3 className="text-base font-bold text-white mt-0.5">
                     {lang === "pt"
-                      ? "Desenvolvedor Web Full-Stack — Sciencedex"
-                      : "Full-Stack Web Developer — Sciencedex"}
+                      ? "Desenvolvedor Web Full-Stack: Sciencedex"
+                      : "Full-Stack Web Developer: Sciencedex"}
                   </h3>
                   <p className="text-xs text-slate-400 mt-1.5 leading-relaxed">
                     {lang === "pt"
@@ -663,8 +663,8 @@ export default function App() {
                   </span>
                   <h3 className="text-base font-bold text-white mt-0.5">
                     {lang === "pt"
-                      ? "Bacharelado em Engenharia Elétrica — Universidade Estadual de Maringá"
-                      : "B.Sc. in Electrical Engineering — State University of Maringá"}
+                      ? "Bacharelado em Engenharia Elétrica: Universidade Estadual de Maringá"
+                      : "B.Sc. in Electrical Engineering: State University of Maringá"}
                   </h3>
                   <p className="text-xs text-slate-400 mt-1.5 leading-relaxed">
                     {lang === "pt"
